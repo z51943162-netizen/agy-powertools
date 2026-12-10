@@ -1,2 +1,0 @@
-MiniLong GitHub permission smoke test (v2).
-Temporary branch only; no application code changes.
